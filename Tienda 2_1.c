@@ -32,13 +32,13 @@ int main() {
 
     do {
         printf("\n======================================================\n");
-        printf("   SISTEMA DE OPTIMIZACION DE PRODUCCION (FAB-ELEC)   \n");
+        printf("   SISTEMA DE OPTIMIZACION DE PRODUCCION    \n");
         printf("======================================================\n");
         printf("Productos registrados: %d / %d\n", total_registrados, MAX_PRODUCTOS);
         printf("1. Ingresar nuevo producto\n");
         printf("2. Mostrar productos registrados\n");
-        printf("3. Editar datos de un producto (Busqueda)\n");
-        printf("4. Eliminar un producto (Busqueda)\n");
+        printf("3. Editar datos de un producto\n");
+        printf("4. Eliminar un producto\n");
         printf("5. Calcular tiempo, recursos, ganancias y viabilidad\n");
         printf("6. Salir\n");
         printf("------------------------------------------------------\n");
