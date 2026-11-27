@@ -147,7 +147,7 @@ void ingresarProducto(char nombres[][MAX_NOMBRE], float *tiempos, float *recurso
 
     char tempNombre[MAX_NOMBRE];
     printf("\n--- INGRESO DE PRODUCTO #%d ---\n", *total + 1);
-    printf("Nombre del componente/producto: ");
+    printf("Nombre del producto: ");
     leerCadena(tempNombre, MAX_NOMBRE);
 
     // Validar que no esté duplicado (ignorando mayusculas/minusculas)
